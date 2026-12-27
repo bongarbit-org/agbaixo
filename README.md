@@ -1,3 +1,7 @@
+> **Ramo de propostas.** Aqui estão a placa em KiCad e as peças para impressão 3D (`Circuito/` e `Structure/`), propostas por Giordano Gatti. A placa
+> nunca foi fabricada, e os suportes impressos não foram usados nos instrumentos. A documentação do instrumento como ele é, com a placa de
+> ilha oficial, está no ramo [`main`](../../tree/main).
+
 # Agbaixo
 Instrumento Agbaixo, em processo de criação pelo BongarBit
 
