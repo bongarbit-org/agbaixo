@@ -62,6 +62,11 @@ do encoder nunca foi usado.
 
 O tracejado mostra o que foi testado e deixado de lado, ou previsto e não feito.
 
+## Experimento guardado aqui
+
+A pasta [`Arduino/PaperPad`](Arduino/PaperPad) tem o código e os dados de um teste com um botão de papel condutivo, sensível à força do toque.
+Ele não está nos instrumentos, que usam botões de arcade.
+
 ## Propostas de fabricação digital
 
 O ramo [`propostas-de-fabricação-digital`](../../tree/propostas-de-fabrica%C3%A7%C3%A3o-digital) guarda a placa em KiCad e as peças
