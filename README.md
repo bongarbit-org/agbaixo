@@ -30,7 +30,7 @@ Para usar o looper, ligue um pedal ou botão ao pino A3.
 
 | Item | Quantidade | Observação |
 |---|---|---|
-| Cabaça cortada ao meio | 1 | 38 cm de altura por 24 cm de largura (medida provisória) |
+| Cabaça cortada ao meio | 1 | 34 cm de altura, 25,7 cm de largura e 13 cm de profundidade |
 | Tampo de compensado | 1 | preso por suportes de madeira |
 | EVA | 1 folha | reveste a parte de trás |
 | Botão de arcade, padrão Sanwa | 16 | baixos e percussão |
