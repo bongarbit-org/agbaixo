@@ -86,7 +86,7 @@ e os suportes são de madeira.
 
 ## Som
 
-A sessão do Ableton Live, com os samples, está em [`Ableton Live/Agbaixo Project`](Ableton%20Live/Agbaixo%20Project): canal 9, com a percussão nas notas 68 a 75 e os baixos de 60 a 67.
+A sessão do Ableton Live, de autoria de Miguel Mendes, está com os samples em [`Ableton Live/Agbaixo Project`](Ableton%20Live/Agbaixo%20Project): canal 9, com a percussão nas notas 68 a 75 e os baixos de 60 a 67.
 
 1. Baixe o repositório inteiro (`Code > Download ZIP`) e não tire o arquivo `.als` da pasta, para o Live achar os samples.
 2. Abra `Agbaixo.als` no **Ableton Live 12 Suite**. A sessão foi salva na versão 12.2.7 e usa o Sampler e o LFO do Max for Live.
@@ -100,7 +100,7 @@ O [sample pack do Bongarbit](https://github.com/bongarbit-org/sample-pack-bongar
 | O quê | Quem |
 |---|---|
 | Ideia, forma e nome | Ninho Brown Xambá, a partir de um desenho em dupla com Jota |
-| Som | Miguel Mendes, com os baixos escolhidos por Ninho Brown Xambá |
+| Som e sessão do Ableton Live | Miguel Mendes, com os baixos escolhidos por Ninho Brown Xambá |
 | Repetição | ideia de Ninho Brown Xambá |
 | Trilhas da placa | soldadas pelo grupo da oficina |
 | Eletrônica e programação | João Tragtenberg |
