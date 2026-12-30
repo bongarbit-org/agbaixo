@@ -5,6 +5,9 @@ Controlador MIDI do [Bongarbit](https://www.instagram.com/bongarbit/), feito com
 ![O Agbaixo no tronco de uma árvore](docs/fotos/agbaixo-na-arvore.jpg)
 *O Agbaixo no tronco de uma árvore do Centro de Arte e Cultura Grupo Bongar - Guitinho da Xambá, em Olinda (foto de João Tragtenberg, 20/08/2024)*
 
+![Ninho Brown e Netinho](docs/fotos/ninho-brown-e-netinho-praca-do-arsenal.jpg)
+*Ninho Brown Xambá e Netinho da Xambá com o Agbaixo e os Botões Falantes, na Praça do Arsenal, no Recife (foto de Miguel Mendes, 28/01/2024)*
+
 ![O Agbaixo, de frente e de lado](docs/fotos/agbaixo-frente-e-lado.jpg)
 *O Agbaixo de frente e de lado (fotos de Tarta de Melo, 09/11/2024)*
 
@@ -116,9 +119,6 @@ O [sample pack do Bongarbit](https://github.com/bongarbit-org/sample-pack-bongar
 
 ![Iran Silva experimenta o Agbaixo](docs/fotos/iran-silva-experimenta-o-agbaixo.jpg)
 *Iran Silva experimenta o Agbaixo (19/10/2023)*
-
-![Ninho Brown e Netinho](docs/fotos/ninho-brown-e-netinho-praca-do-arsenal.jpg)
-*Ninho Brown Xambá e Netinho da Xambá com o Agbaixo e os Botões Falantes, na Praça do Arsenal, no Recife (foto de Miguel Mendes, 28/01/2024)*
 
 ## Licença
 
