@@ -117,9 +117,6 @@ O [sample pack do Bongarbit](https://github.com/bongarbit-org/sample-pack-bongar
 ![Agbaixo e Botões Falantes na Feira das Mulheres Pretas](docs/fotos/feira-das-mulheres-pretas.jpg)
 *O Agbaixo e os Botões Falantes no encerramento da oficina, na Feira das Mulheres Pretas (14/10/2023)*
 
-![Iran Silva experimenta o Agbaixo](docs/fotos/iran-silva-experimenta-o-agbaixo.jpg)
-*Iran Silva experimenta o Agbaixo (19/10/2023)*
-
 ## Licença
 
 Licença própria do Bongarbit, em [LICENSE](LICENSE). O instrumento nasceu dos conhecimentos do Quilombo Urbano da Xambá.
