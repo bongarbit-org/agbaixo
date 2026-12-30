@@ -2,6 +2,9 @@
 
 Controlador MIDI do [Bongarbit](https://www.instagram.com/bongarbit/), feito com uma cabaça e 16 botões e inspirado na sanfona de oito baixos. Precisa de um computador para soar.
 
+![O Agbaixo no tronco de uma árvore](docs/fotos/agbaixo-na-arvore.jpg)
+*O Agbaixo no tronco de uma árvore do Centro de Arte e Cultura Grupo Bongar - Guitinho da Xambá, em Olinda (foto de João Tragtenberg, 20/08/2024)*
+
 ![O Agbaixo, de frente e de lado](docs/fotos/agbaixo-frente-e-lado.jpg)
 *O Agbaixo de frente e de lado (fotos de Tarta de Melo, 09/11/2024)*
 
