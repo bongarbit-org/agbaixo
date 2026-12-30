@@ -86,9 +86,9 @@ e os suportes são de madeira.
 
 ## Som
 
-A sessão do Ableton Live, de autoria de Miguel Mendes, está com os samples em [`Ableton Live/Agbaixo Project`](Ableton%20Live/Agbaixo%20Project): canal 9, com a percussão nas notas 68 a 75 e os baixos de 60 a 67.
+A sessão do Ableton Live, de autoria de Miguel Mendes, está com os samples em [`Ableton Live/Agbaixo Project.zip`](Ableton%20Live/Agbaixo%20Project.zip): canal 9, com a percussão nas notas 68 a 75 e os baixos de 60 a 67.
 
-1. Baixe o repositório inteiro (`Code > Download ZIP`) e não tire o arquivo `.als` da pasta, para o Live achar os samples.
+1. Baixe o zip e descompacte. Não tire o arquivo `.als` da pasta, para o Live achar os samples.
 2. Abra `Agbaixo.als` no **Ableton Live 12 Suite**. A sessão foi salva na versão 12.2.7 e usa o Sampler e o LFO do Max for Live.
 3. A entrada MIDI está apontada para o "SparkFun Pro Micro": se o seu Arduino aparecer com outro nome, escolha-o em `MIDI From`, nas duas faixas.
 
